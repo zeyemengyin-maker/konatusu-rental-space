@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>コナトゥス レンタルスペース｜東室蘭駅徒歩1分・キッチン付き</title>
-<meta name="description" content="東室蘭駅から徒歩1分、約12畳・着席22名のキッチン付きレンタルスペース。スペースのみ500円／時間、キッチン利用あり800円／時間。料理教室、ワークショップ、サークルの集まりに。">
+<meta name="description" content="東室蘭駅から徒歩1分、約12畳・着席22名のキッチン付きレンタルスペース。平日はスペースのみ500円／時間から、土日は1,000円／時間から。料理教室、ワークショップ、サークルの集まりに。">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +226,8 @@ section.blk.dark .sec-head p{color:#B9C8BE}
 .price-card .amount{margin-top:20px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .price-card .amount .yen{font-family:"Jost",sans-serif;font-size:76px;font-weight:700;line-height:.95;color:var(--accent-strong);letter-spacing:.01em}
 .price-card .amount .per{font-size:16px;font-weight:900;color:var(--green-900)}
+.price-card .amount-sub{margin-top:12px;font-size:15px;font-weight:700;color:#37463D}
+.price-card .amount-sub strong{font-family:"Jost",sans-serif;font-size:24px;font-weight:700;color:var(--accent-strong);margin:0 2px}
 @media (max-width:640px){.price-card .amount .yen{font-size:64px}}
 .price-card ul{list-style:none;margin-top:20px;border-top:1px solid #E7E0D2;padding-top:18px}
 .price-card ul li{font-size:14.5px;padding:5px 0 5px 26px;position:relative;color:#37463D}
@@ -287,7 +289,7 @@ section.blk.dark .sec-head p{color:#B9C8BE}
 .seg button[aria-pressed="true"]{background:#fff;color:var(--green-900)}
 .sim input[type="range"]{width:100%;accent-color:var(--accent);height:44px}
 .sim .hours-val{font-family:"Jost",sans-serif;font-size:22px;font-weight:600;color:#fff}
-.sim-total{text-align:right}
+.sim-total{text-align:right;grid-column:1/-1}
 @media (max-width:860px){.sim-total{text-align:left}}
 .sim-total .t-label{font-size:13px;font-weight:700;color:#C4D2C9;letter-spacing:.06em}
 .sim-total .t-amount{font-family:"Jost",sans-serif;font-size:44px;font-weight:600;line-height:1.15;color:#F2B26B}
@@ -909,14 +911,15 @@ header.site{animation:header-in .6s ease 2.25s both}
       <p class="en">Plan</p>
       <h2>料金プラン</h2>
       <span class="special-flag">期間限定特別価格</span>
-      <p>まずは使ってもらうことを優先した、試験運用価格です。平日・土日とも同額のシンプルな料金にしています。</p>
+      <p>まずは使ってもらうことを優先した、試験運用価格です。平日はお手頃に、土日はゆったり使える料金にしています。</p>
     </div>
     <div class="plan-grid">
       <article class="price-card reveal">
         <span class="ribbon-special">期間限定特別価格</span>
         <p class="plan-name">スペースのみ</p>
         <p class="plan-desc">キッチンを使わない、講座・集まり・撮影などに。</p>
-        <div class="amount"><span class="yen">500</span><span class="per">円 ／ 時間</span></div>
+        <div class="amount"><span class="yen">500</span><span class="per">円 ／ 時間（平日）</span></div>
+        <p class="amount-sub">土日は <strong>1,000</strong> 円 ／ 時間</p>
         <ul>
           <li>長机2台・机3台・座席約22席</li>
           <li>ホワイトボード壁・Wi-Fi</li>
@@ -928,7 +931,8 @@ header.site{animation:header-in .6s ease 2.25s both}
         <span class="badge-trial">おすすめ</span>
         <p class="plan-name">キッチン利用あり</p>
         <p class="plan-desc">調理器具・食器込み。料理教室や「作って食べる」会に。</p>
-        <div class="amount"><span class="yen">800</span><span class="per">円 ／ 時間</span></div>
+        <div class="amount"><span class="yen">800</span><span class="per">円 ／ 時間（平日）</span></div>
+        <p class="amount-sub">土日は <strong>1,500</strong> 円 ／ 時間</p>
         <ul>
           <li>スペースのみの内容すべて</li>
           <li>キッチン・調理器具・食器の利用</li>
@@ -964,8 +968,7 @@ header.site{animation:header-in .6s ease 2.25s both}
             <tr><th>パック</th><th>スペースのみ</th><th>キッチン利用あり</th></tr>
           </thead>
           <tbody>
-            <tr><th>3時間パック</th><td>2,200円</td><td>3,300円</td></tr>
-            <tr><th>1日パック <small>平日 6:00〜16:00</small></th><td>5,000円</td><td>7,000円</td></tr>
+            <tr><th>1日パック <small>平日 6:00〜16:00</small></th><td>3,000円</td><td>4,000円</td></tr>
             <tr><th>1日パック <small>土日 6:00〜23:00</small></th><td>8,000円</td><td>10,000円</td></tr>
           </tbody>
         </table>
@@ -983,12 +986,17 @@ header.site{animation:header-in .6s ease 2.25s both}
           </div>
         </div>
         <div>
+          <span class="flabel" id="sim-day-label">曜日</span>
+          <div class="seg" role="group" aria-labelledby="sim-day-label">
+            <button type="button" id="seg-day-wd" aria-pressed="true">平日</button>
+            <button type="button" id="seg-day-we" aria-pressed="false">土日</button>
+          </div>
+        </div>
+        <div>
           <span class="flabel" id="sim-type-label">料金タイプ</span>
-          <div class="seg wrap" role="group" aria-labelledby="sim-type-label">
+          <div class="seg" role="group" aria-labelledby="sim-type-label">
             <button type="button" id="type-hourly" aria-pressed="true">時間貸し</button>
-            <button type="button" id="type-pack3" aria-pressed="false">3時間パック</button>
-            <button type="button" id="type-day-wd" aria-pressed="false">1日パック（平日）</button>
-            <button type="button" id="type-day-we" aria-pressed="false">1日パック（土日）</button>
+            <button type="button" id="type-daypack" aria-pressed="false">1日パック</button>
           </div>
         </div>
         <div class="hours-block" id="sim-hours-block">
@@ -1001,7 +1009,7 @@ header.site{animation:header-in .6s ease 2.25s both}
           <div class="t-break" id="sim-break">500円 × 3時間</div>
         </div>
       </div>
-      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日・土日とも同額です。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。パック料金は時間貸しより割高になる場合があります。用途に合わせてお選びください。</p>
+      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日と土日で料金が異なります（平日：スペースのみ500円・キッチン利用あり800円／時間、土日：スペースのみ1,000円・キッチン利用あり1,500円／時間）。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。長く使う日は、1日パックのほうがお得になります。</p>
     </div>
   </div>
 </section>
@@ -1442,20 +1450,24 @@ header.site{animation:header-in .6s ease 2.25s both}
 
   /* price simulator */
   var planKey = "space"; /* space | kitchen */
-  var typeKey = "hourly"; /* hourly | pack3 | daywd | daywe */
-  var HOURLY = { space: 500, kitchen: 800 };
-  var PACKS = {
-    pack3: { space: 2200, kitchen: 3300, label: "3時間パック" },
-    daywd: { space: 5000, kitchen: 7000, label: "1日パック（平日 6:00〜16:00）" },
-    daywe: { space: 8000, kitchen: 10000, label: "1日パック（土日 6:00〜23:00）" }
+  var dayKey = "wd"; /* wd (平日) | we (土日) */
+  var typeKey = "hourly"; /* hourly | daypack */
+  var HOURLY = {
+    wd: { space: 500, kitchen: 800 },
+    we: { space: 1000, kitchen: 1500 }
   };
+  var DAYPACK = {
+    wd: { space: 3000, kitchen: 4000, label: "1日パック（平日 6:00〜16:00）" },
+    we: { space: 8000, kitchen: 10000, label: "1日パック（土日 6:00〜23:00）" }
+  };
+  var MAXH = { wd: 10, we: 17 };
   var segSpace = document.getElementById("seg-space");
   var segKitchen = document.getElementById("seg-kitchen");
+  var segDayWd = document.getElementById("seg-day-wd");
+  var segDayWe = document.getElementById("seg-day-we");
   var typeBtns = {
     hourly: document.getElementById("type-hourly"),
-    pack3: document.getElementById("type-pack3"),
-    daywd: document.getElementById("type-day-wd"),
-    daywe: document.getElementById("type-day-we")
+    daypack: document.getElementById("type-daypack")
   };
   var hoursInput = document.getElementById("sim-hours");
   var hoursBlock = document.getElementById("sim-hours-block");
@@ -1467,13 +1479,13 @@ header.site{animation:header-in .6s ease 2.25s both}
     var h = parseInt(hoursInput.value, 10);
     hoursVal.textContent = h;
     if (typeKey === "hourly") {
-      var rate = HOURLY[planKey];
+      var rate = HOURLY[dayKey][planKey];
       amountEl.textContent = fmt(rate * h);
-      breakEl.textContent = fmt(rate) + "円 × " + h + "時間";
+      breakEl.textContent = fmt(rate) + "円 × " + h + "時間（" + (dayKey === "wd" ? "平日" : "土日") + "）";
       hoursInput.disabled = false;
       hoursBlock.classList.remove("off");
     } else {
-      var pack = PACKS[typeKey];
+      var pack = DAYPACK[dayKey];
       amountEl.textContent = fmt(pack[planKey]);
       breakEl.textContent = pack.label + "（固定料金）";
       hoursInput.disabled = true;
@@ -1486,6 +1498,14 @@ header.site{animation:header-in .6s ease 2.25s both}
     segKitchen.setAttribute("aria-pressed", btn === segKitchen ? "true" : "false");
     updateSim();
   }
+  function setDay(key){
+    dayKey = key;
+    segDayWd.setAttribute("aria-pressed", key === "wd" ? "true" : "false");
+    segDayWe.setAttribute("aria-pressed", key === "we" ? "true" : "false");
+    hoursInput.max = MAXH[key];
+    if (parseInt(hoursInput.value, 10) > MAXH[key]) hoursInput.value = MAXH[key];
+    updateSim();
+  }
   function setType(key){
     typeKey = key;
     Object.keys(typeBtns).forEach(function(k){
@@ -1495,10 +1515,13 @@ header.site{animation:header-in .6s ease 2.25s both}
   }
   segSpace.addEventListener("click", function(){ setPlan("space", segSpace); });
   segKitchen.addEventListener("click", function(){ setPlan("kitchen", segKitchen); });
+  segDayWd.addEventListener("click", function(){ setDay("wd"); });
+  segDayWe.addEventListener("click", function(){ setDay("we"); });
   Object.keys(typeBtns).forEach(function(k){
     typeBtns[k].addEventListener("click", function(){ setType(k); });
   });
   hoursInput.addEventListener("input", updateSim);
+  hoursInput.max = MAXH[dayKey];
   updateSim();
 
   /* FAQ accordion */
