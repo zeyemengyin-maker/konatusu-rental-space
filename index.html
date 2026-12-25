@@ -311,6 +311,41 @@ section.blk.dark .sec-head p{color:#B9C8BE}
 .pack-box th small{font-weight:500;color:#B9C8BE;font-size:12.5px}
 @media (max-width:640px){.pack-box{padding:22px 18px}.pack-box table{font-size:13.5px}}
 
+/* closure-period (休館期間 12/27〜1/18) special */
+.break-band{background:var(--paper);border-bottom:1px solid var(--line);padding:52px 0}
+.break-inner{
+  border:2px solid var(--accent);border-radius:14px;background:var(--surface);
+  padding:32px 34px;box-shadow:var(--shadow);
+}
+@media (max-width:640px){.break-inner{padding:26px 20px}}
+.break-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#A61C1C;color:#fff;font-weight:900;font-size:13.5px;letter-spacing:.07em;
+  border-radius:999px;padding:6px 16px;
+}
+.break-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#FFD166;flex:none}
+.break-inner h2{font-size:clamp(20px,2.6vw,26px);font-weight:900;line-height:1.5;margin-top:16px}
+.break-inner>p{margin-top:10px;color:var(--muted);font-size:15px;max-width:46em}
+.break-prices{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+@media (max-width:860px){.break-prices{grid-template-columns:1fr 1fr}}
+.break-price.wide{grid-column:1/-1}
+@media (max-width:560px){.break-prices{grid-template-columns:1fr}}
+.break-price{
+  background:var(--paper);border:1px solid var(--card-line);border-radius:10px;
+  padding:14px 16px;
+}
+.break-price .bp-label{font-size:13px;font-weight:700;color:var(--muted)}
+.break-price .bp-num{font-family:"Jost",sans-serif;font-size:30px;font-weight:700;line-height:1.2;color:var(--accent-strong)}
+.break-price .bp-num small{font-family:"Noto Sans JP",sans-serif;font-size:13px;font-weight:700}
+@media (prefers-color-scheme: dark){.break-price .bp-num{color:var(--accent)}}
+.break-meta{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.break-meta a{font-weight:700;color:var(--accent-strong)}
+@media (prefers-color-scheme: dark){.break-meta a{color:var(--accent)}}
+.break-box{border:2px solid var(--accent)!important;background:rgba(217,125,43,.10);margin-top:26px}
+.break-box .break-pill{margin-bottom:14px}
+.break-box p.bb-note{margin-top:14px;font-size:14px;color:#D8E2DB;line-height:1.9}
+.seg button:disabled{opacity:.38;cursor:default}
+
 /* gallery groups */
 .gal-group{margin-top:40px}
 .gal-group:first-of-type{margin-top:0}
@@ -483,6 +518,27 @@ footer.site{background:var(--green-950);color:#C4D2C9;margin-top:104px}
 }
 .cal-note h3{font-size:14.5px;font-weight:900;color:var(--accent-strong);margin-bottom:4px}
 @media (prefers-color-scheme: dark){.cal-note h3{color:var(--accent)}}
+.cal-legend{
+  margin-top:22px;background:var(--surface);border:1px solid var(--card-line);
+  border-radius:12px;padding:24px 26px;
+}
+.cal-legend h3{font-size:15.5px;font-weight:900;margin-bottom:6px}
+.cal-legend>p{font-size:14px;color:var(--muted);max-width:46em}
+.cal-legend-list{list-style:none;margin-top:16px;display:grid;gap:12px}
+.cal-legend-list li{
+  display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;
+  padding:14px 16px;border:1px solid var(--card-line);border-radius:10px;background:var(--paper);
+}
+.cal-chip{
+  flex:none;display:inline-flex;align-items:center;min-height:32px;
+  background:var(--green-800);color:#fff;font-weight:700;font-size:13.5px;
+  border-radius:999px;padding:5px 14px;white-space:nowrap;
+}
+.cal-chip.full{background:#A61C1C}
+.cal-legend-list .cl-text{flex:1;min-width:min(100%,300px);font-size:14.5px;line-height:1.75}
+.cal-legend-list .cl-text strong{font-weight:900}
+.cal-legend-list .cl-text .free{color:var(--accent-strong);font-weight:900}
+@media (prefers-color-scheme: dark){.cal-legend-list .cl-text .free{color:var(--accent)}}
 .form-wrap{max-width:820px;margin:36px auto 0;text-align:left}
 .form-wrap .embed-note{color:#B9C8BE;margin-top:14px;text-align:center}
 .form-wrap .embed-note a{color:#F2B26B}
@@ -839,6 +895,33 @@ header.site{animation:header-in .6s ease 2.25s both}
   </div>
 </div>
 
+<!-- CLOSURE-PERIOD NOTICE (2026/12/27〜2027/1/18) -->
+<div class="break-band">
+  <div class="wrap">
+    <div class="break-inner">
+      <span class="break-pill">期間限定｜休館期間のご案内</span>
+      <h2>12月27日〜1月18日は、休館期間のため終日お貸し出しできます</h2>
+      <p>2026年12月27日〜2027年1月18日は、高校生の無料開放がお休みの休館期間です。この期間は、平日・土日を問わず 6:00〜23:00 までお貸し出しできます。期間中だけの特別料金でご案内しますので、年末年始の集まりや作業にも、ぜひお気軽にご利用ください。</p>
+      <div class="break-prices">
+        <div class="break-price">
+          <p class="bp-label">スペースのみ（時間貸し）</p>
+          <p class="bp-num">700<small> 円 ／ 時間</small></p>
+        </div>
+        <div class="break-price">
+          <p class="bp-label">キッチン利用あり（時間貸し）</p>
+          <p class="bp-num">1,000<small> 円 ／ 時間</small></p>
+        </div>
+        <div class="break-price wide">
+          <p class="bp-label">半日パックもあります</p>
+          <p style="font-size:15px;font-weight:700;margin-top:4px">前半 7:00〜16:00 ／ 後半 16:00〜23:00</p>
+          <p style="font-size:15px;font-weight:700;margin-top:2px">スペースのみ 4,000円 ／ キッチン付き 5,000円</p>
+        </div>
+      </div>
+      <p class="break-meta">※休館期間中は、平日・土日とも同じ料金です。通常料金との違いは<a href="#plan">料金プラン</a>でご確認いただけます。</p>
+    </div>
+  </div>
+</div>
+
 <!-- CONCEPT -->
 <section class="blk" id="concept">
   <span class="vtext" aria-hidden="true">CONCEPT</span>
@@ -943,6 +1026,20 @@ header.site{animation:header-in .6s ease 2.25s both}
 
     <p class="special-note reveal"><strong>期間限定の特別価格です。</strong>終了の際はこちらのページでお知らせしますので、気になっている方はお早めにどうぞ。</p>
 
+    <div class="pack-box break-box reveal">
+      <span class="break-pill">期間限定｜休館期間（12月27日〜1月18日）の特別料金</span>
+      <table>
+        <thead>
+          <tr><th>休館期間の料金</th><th>スペースのみ</th><th>キッチン利用あり</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>時間貸し <small>1時間あたり</small></th><td>700円</td><td>1,000円</td></tr>
+          <tr><th>半日パック <small>前半 7:00〜16:00／後半 16:00〜23:00</small></th><td>4,000円</td><td>5,000円</td></tr>
+        </tbody>
+      </table>
+      <p class="bb-note">休館期間中は、高校生の無料開放がお休みのため、平日・土日を問わず 6:00〜23:00 までご利用いただけます。料金も平日・土日とも同じです。ゆっくり使いたい日は、半日パックもご検討ください。</p>
+    </div>
+
     <div class="plan-notes">
       <div class="hours-box reveal">
         <h3>利用できる時間</h3>
@@ -979,6 +1076,13 @@ header.site{animation:header-in .6s ease 2.25s both}
       <h3>料金シミュレーション<span class="en">SIMULATION</span></h3>
       <div class="sim-grid">
         <div>
+          <span class="flabel" id="sim-mode-label">ご利用の期間</span>
+          <div class="seg wrap" role="group" aria-labelledby="sim-mode-label">
+            <button type="button" id="seg-mode-normal" aria-pressed="true">通常</button>
+            <button type="button" id="seg-mode-break" aria-pressed="false">休館期間（12/27〜1/18）</button>
+          </div>
+        </div>
+        <div>
           <span class="flabel" id="sim-plan-label">プラン</span>
           <div class="seg" role="group" aria-labelledby="sim-plan-label">
             <button type="button" id="seg-space" aria-pressed="true">スペースのみ</button>
@@ -1009,7 +1113,7 @@ header.site{animation:header-in .6s ease 2.25s both}
           <div class="t-break" id="sim-break">500円 × 3時間</div>
         </div>
       </div>
-      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日と土日で料金が異なります（平日：スペースのみ500円・キッチン利用あり800円／時間、土日：スペースのみ1,000円・キッチン利用あり1,500円／時間）。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。長く使う日は、1日パックのほうがお得になります。</p>
+      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日と土日で料金が異なります（平日：スペースのみ500円・キッチン利用あり800円／時間、土日：スペースのみ1,000円・キッチン利用あり1,500円／時間）。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。長く使う日は、1日パックのほうがお得になります。休館期間（12/27〜1/18）を選ぶと、平日・土日を問わない期間料金（スペースのみ700円・キッチン利用あり1,000円／時間、6:00〜23:00・最大17時間）で計算します。休館期間は半日パック（前半7:00〜16:00／後半16:00〜23:00、スペースのみ4,000円・キッチン付き5,000円）も選べます。</p>
     </div>
   </div>
 </section>
@@ -1234,13 +1338,32 @@ header.site{animation:header-in .6s ease 2.25s both}
     <div class="sec-head reveal">
       <p class="en">Calendar</p>
       <h2>空き状況カレンダー</h2>
-      <p>予約が入っている日時が表示されます（表示されるのは予定の有無のみです）。空いている日時を選んで、申込フォームからお申し込みください。受け付けは平日6:00〜16:00、土日6:00〜23:00です。</p>
+      <p>予約が入っている日時と、その利用時間（例：7:00〜16:00）が表示されます。半日パックの前半だけ・後半だけの予約の日は、空いている時間帯が残っていますので、下の「カレンダーの見方」とあわせてご確認ください。空いている日時を選んで、申込フォームからお申し込みください。受け付けは平日6:00〜16:00、土日6:00〜23:00です。</p>
     </div>
     <div class="embed-card reveal">
-      <iframe class="cal" title="コナトゥス レンタルスペース 空き状況カレンダー" loading="lazy" src="https://calendar.google.com/calendar/embed?src=c98c8618fb95010659e83637fc56e867d053d31e402117c6a10d63318b6cdd51%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;mode=MONTH&amp;hl=ja"></iframe>
+      <iframe class="cal" title="コナトゥス レンタルスペース 空き状況カレンダー" loading="lazy" src="https://calendar.google.com/calendar/embed?src=c98c8618fb95010659e83637fc56e867d053d31e402117c6a10d63318b6cdd51%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;mode=AGENDA&amp;hl=ja"></iframe>
+    </div>
+    <div class="cal-legend reveal">
+      <h3>カレンダーの見方（半日パック対応）</h3>
+      <p>カレンダーには、予約が入っている時間帯がそのまま表示されます。表示がない時間帯は空いています。半日パックは前半 7:00〜16:00／後半 16:00〜23:00 の2枠です。</p>
+      <ul class="cal-legend-list">
+        <li>
+          <span class="cal-chip">7:00〜16:00 予約あり</span>
+          <span class="cl-text"><strong>前半（半日パック前半）だけ予約済み</strong>です。<span class="free">後半 16:00〜23:00 は空いています</span> — 半日パック（後半）や時間貸しでご利用いただけます。</span>
+        </li>
+        <li>
+          <span class="cal-chip">16:00〜23:00 予約あり</span>
+          <span class="cl-text"><strong>後半（半日パック後半）だけ予約済み</strong>です。<span class="free">前半 7:00〜16:00 は空いています</span> — 半日パック（前半）や時間貸しでご利用いただけます。</span>
+        </li>
+        <li>
+          <span class="cal-chip full">予約あり（終日）</span>
+          <span class="cl-text"><strong>1日を通して予約済み</strong>です。この日は空きがありません。別の日をご検討ください。</span>
+        </li>
+      </ul>
+      <p style="margin-top:14px">※時間貸しのご予約も、ご利用の時間帯で表示されます（例：10:00〜13:00 予約あり）。その前後の時間帯は空いています。</p>
     </div>
     <div class="embed-actions reveal">
-      <a class="btn btn-ghost" href="https://calendar.google.com/calendar/embed?src=c98c8618fb95010659e83637fc56e867d053d31e402117c6a10d63318b6cdd51%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;mode=MONTH&amp;hl=ja" target="_blank" rel="noopener">空き状況カレンダーを開く（表示されない方はこちら）</a>
+      <a class="btn btn-ghost" href="https://calendar.google.com/calendar/embed?src=c98c8618fb95010659e83637fc56e867d053d31e402117c6a10d63318b6cdd51%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;mode=AGENDA&amp;hl=ja" target="_blank" rel="noopener">空き状況カレンダーを開く（表示されない方はこちら）</a>
       <a class="btn btn-accent" href="#contact">申込フォームへ進む</a>
       <p class="embed-note">カレンダーが表示されない場合は、少し待ってからページを再読み込みするか、上のボタンからカレンダーを開いてご確認ください。</p>
     </div>
@@ -1452,6 +1575,7 @@ header.site{animation:header-in .6s ease 2.25s both}
   var planKey = "space"; /* space | kitchen */
   var dayKey = "wd"; /* wd (平日) | we (土日) */
   var typeKey = "hourly"; /* hourly | daypack */
+  var modeKey = "normal"; /* normal | break (休館期間 12/27〜1/18) */
   var HOURLY = {
     wd: { space: 500, kitchen: 800 },
     we: { space: 1000, kitchen: 1500 }
@@ -1461,6 +1585,10 @@ header.site{animation:header-in .6s ease 2.25s both}
     we: { space: 8000, kitchen: 10000, label: "1日パック（土日 6:00〜23:00）" }
   };
   var MAXH = { wd: 10, we: 17 };
+  /* 休館期間：平日・土日同額。パックは1日パックではなく半日パック */
+  var BREAK_HOURLY = { space: 700, kitchen: 1000 };
+  var BREAK_PACK = { space: 4000, kitchen: 5000, label: "半日パック（休館期間 前半7:00〜16:00／後半16:00〜23:00）" };
+  var BREAK_MAXH = 17;
   var segSpace = document.getElementById("seg-space");
   var segKitchen = document.getElementById("seg-kitchen");
   var segDayWd = document.getElementById("seg-day-wd");
@@ -1469,6 +1597,8 @@ header.site{animation:header-in .6s ease 2.25s both}
     hourly: document.getElementById("type-hourly"),
     daypack: document.getElementById("type-daypack")
   };
+  var segModeNormal = document.getElementById("seg-mode-normal");
+  var segModeBreak = document.getElementById("seg-mode-break");
   var hoursInput = document.getElementById("sim-hours");
   var hoursBlock = document.getElementById("sim-hours-block");
   var hoursVal = document.getElementById("hours-val");
@@ -1479,13 +1609,13 @@ header.site{animation:header-in .6s ease 2.25s both}
     var h = parseInt(hoursInput.value, 10);
     hoursVal.textContent = h;
     if (typeKey === "hourly") {
-      var rate = HOURLY[dayKey][planKey];
+      var rate = modeKey === "break" ? BREAK_HOURLY[planKey] : HOURLY[dayKey][planKey];
       amountEl.textContent = fmt(rate * h);
-      breakEl.textContent = fmt(rate) + "円 × " + h + "時間（" + (dayKey === "wd" ? "平日" : "土日") + "）";
+      breakEl.textContent = fmt(rate) + "円 × " + h + "時間（" + (modeKey === "break" ? "休館期間" : (dayKey === "wd" ? "平日" : "土日")) + "）";
       hoursInput.disabled = false;
       hoursBlock.classList.remove("off");
     } else {
-      var pack = DAYPACK[dayKey];
+      var pack = modeKey === "break" ? BREAK_PACK : DAYPACK[dayKey];
       amountEl.textContent = fmt(pack[planKey]);
       breakEl.textContent = pack.label + "（固定料金）";
       hoursInput.disabled = true;
@@ -1513,6 +1643,20 @@ header.site{animation:header-in .6s ease 2.25s both}
     });
     updateSim();
   }
+  function setMode(key){
+    modeKey = key;
+    segModeNormal.setAttribute("aria-pressed", key === "normal" ? "true" : "false");
+    segModeBreak.setAttribute("aria-pressed", key === "break" ? "true" : "false");
+    var isBreak = key === "break";
+    segDayWd.disabled = isBreak;
+    segDayWe.disabled = isBreak;
+    typeBtns.daypack.textContent = isBreak ? "半日パック" : "1日パック";
+    hoursInput.max = isBreak ? BREAK_MAXH : MAXH[dayKey];
+    if (parseInt(hoursInput.value, 10) > parseInt(hoursInput.max, 10)) hoursInput.value = hoursInput.max;
+    updateSim();
+  }
+  segModeNormal.addEventListener("click", function(){ setMode("normal"); });
+  segModeBreak.addEventListener("click", function(){ setMode("break"); });
   segSpace.addEventListener("click", function(){ setPlan("space", segSpace); });
   segKitchen.addEventListener("click", function(){ setPlan("kitchen", segKitchen); });
   segDayWd.addEventListener("click", function(){ setDay("wd"); });
