@@ -1066,7 +1066,7 @@ header.site{animation:header-in .6s ease 2.25s both}
           </thead>
           <tbody>
             <tr><th>1日パック <small>平日 6:00〜16:00</small></th><td>3,000円</td><td>4,000円</td></tr>
-            <tr><th>1日パック <small>土日 6:00〜23:00</small></th><td>8,000円</td><td>10,000円</td></tr>
+            <tr><th>半日パック <small>土日 前半 7:00〜16:00／後半 16:00〜23:00</small></th><td>5,000円</td><td>7,000円</td></tr>
           </tbody>
         </table>
       </div>
@@ -1113,7 +1113,7 @@ header.site{animation:header-in .6s ease 2.25s both}
           <div class="t-break" id="sim-break">500円 × 3時間</div>
         </div>
       </div>
-      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日と土日で料金が異なります（平日：スペースのみ500円・キッチン利用あり800円／時間、土日：スペースのみ1,000円・キッチン利用あり1,500円／時間）。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。長く使う日は、1日パックのほうがお得になります。休館期間（12/27〜1/18）を選ぶと、平日・土日を問わない期間料金（スペースのみ700円・キッチン利用あり1,000円／時間、6:00〜23:00・最大17時間）で計算します。休館期間は半日パック（前半7:00〜16:00／後半16:00〜23:00、スペースのみ4,000円・キッチン付き5,000円）も選べます。</p>
+      <p class="sim-note">※試験運用価格での目安です。時間貸しは平日と土日で料金が異なります（平日：スペースのみ500円・キッチン利用あり800円／時間、土日：スペースのみ1,000円・キッチン利用あり1,500円／時間）。平日は6:00〜16:00（最大10時間）、土日は6:00〜23:00（最大17時間）までご利用いただけます。長く使う日は、平日は1日パック、土日は半日パック（前半 7:00〜16:00／後半 16:00〜23:00、スペースのみ5,000円・キッチン付き7,000円）のほうがお得になります。休館期間（12/27〜1/18）を選ぶと、平日・土日を問わない期間料金（スペースのみ700円・キッチン利用あり1,000円／時間、6:00〜23:00・最大17時間）で計算します。休館期間は半日パック（前半7:00〜16:00／後半16:00〜23:00、スペースのみ4,000円・キッチン付き5,000円）も選べます。</p>
     </div>
   </div>
 </section>
@@ -1582,7 +1582,7 @@ header.site{animation:header-in .6s ease 2.25s both}
   };
   var DAYPACK = {
     wd: { space: 3000, kitchen: 4000, label: "1日パック（平日 6:00〜16:00）" },
-    we: { space: 8000, kitchen: 10000, label: "1日パック（土日 6:00〜23:00）" }
+    we: { space: 5000, kitchen: 7000, label: "半日パック（土日 前半7:00〜16:00／後半16:00〜23:00）" }
   };
   var MAXH = { wd: 10, we: 17 };
   /* 休館期間：平日・土日同額。パックは1日パックではなく半日パック */
@@ -1632,6 +1632,7 @@ header.site{animation:header-in .6s ease 2.25s both}
     dayKey = key;
     segDayWd.setAttribute("aria-pressed", key === "wd" ? "true" : "false");
     segDayWe.setAttribute("aria-pressed", key === "we" ? "true" : "false");
+    if (modeKey === "normal") typeBtns.daypack.textContent = key === "we" ? "半日パック" : "1日パック";
     hoursInput.max = MAXH[key];
     if (parseInt(hoursInput.value, 10) > MAXH[key]) hoursInput.value = MAXH[key];
     updateSim();
@@ -1650,7 +1651,7 @@ header.site{animation:header-in .6s ease 2.25s both}
     var isBreak = key === "break";
     segDayWd.disabled = isBreak;
     segDayWe.disabled = isBreak;
-    typeBtns.daypack.textContent = isBreak ? "半日パック" : "1日パック";
+    typeBtns.daypack.textContent = isBreak ? "半日パック" : (dayKey === "we" ? "半日パック" : "1日パック");
     hoursInput.max = isBreak ? BREAK_MAXH : MAXH[dayKey];
     if (parseInt(hoursInput.value, 10) > parseInt(hoursInput.max, 10)) hoursInput.value = hoursInput.max;
     updateSim();
